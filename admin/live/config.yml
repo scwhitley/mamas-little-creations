@@ -1,0 +1,64 @@
+# Production editor (Decap CMS + Netlify Identity). At launch this moves to /admin/ and the demo is removed.
+# Every save commits content/site.json to GitHub and Netlify republishes the site (about a minute).
+backend:
+  name: git-gateway
+  branch: main
+site_url: https://mamaslittlecreations.netlify.app
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: site
+    label: Website
+    files:
+      - name: content
+        label: Products, calendar, photos & info
+        file: content/site.json
+        format: json
+        fields:
+          - label: Business info
+            name: business
+            widget: object
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: Tagline, name: tagline, widget: string}
+              - {label: About, name: about, widget: text}
+              - {label: Phone, name: phone, widget: string}
+              - {label: Email, name: email, widget: string, required: false}
+              - {label: Service area, name: area, widget: string}
+              - {label: Instagram link, name: instagram, widget: string}
+              - {label: Facebook link, name: facebook, widget: string}
+              - {label: Announcement banner, name: announcement, widget: string, required: false}
+          - label: Products
+            name: products
+            widget: list
+            summary: "{{fields.name}} ({{fields.price}})"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: Category, name: category, widget: select, options: ["Cotton Candy", "Popcorn", "Favors", "Other"]}
+              - {label: Description, name: desc, widget: string, required: false}
+              - {label: Price, name: price, widget: string, required: false}
+              - {label: Photo, name: image, widget: image}
+              - {label: Show on home page, name: featured, widget: boolean, default: false}
+          - {label: Flavors, name: flavors, widget: list}
+          - label: Services
+            name: services
+            widget: list
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: Emoji, name: icon, widget: string}
+          - label: Photos
+            name: gallery
+            widget: list
+            fields:
+              - {label: Photo, name: image, widget: image}
+              - {label: Caption, name: caption, widget: string, required: false}
+          - label: Calendar
+            name: events
+            widget: list
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - {label: Event name, name: title, widget: string}
+              - {label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+              - {label: Time, name: time, widget: string, required: false}
+              - {label: Where, name: place, widget: string, required: false}
+              - {label: Private booking (shows as Booked), name: booked, widget: boolean, default: false}

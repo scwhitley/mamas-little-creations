@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "Mama's Little Creations",
+    "tagline": "Fresh-spun cotton candy and popcorn for every celebration",
+    "about": "We're a family-owned mobile treat stand serving fresh-spun cotton candy and hot popcorn at events across North Carolina. Find us at your next festival, or book us to bring the sweet stuff to your school, church, office or party.",
+    "phone": "(919) 249-8711",
+    "email": "",
+    "area": "Raleigh, Angier & across North Carolina",
+    "instagram": "https://www.instagram.com/mamaslittlecreationsllc/",
+    "facebook": "https://www.facebook.com/p/Mamas-Little-Creations-LLC-61577949325031/",
+    "announcement": "Now booking holiday parties and spring festivals!"
+  },
+  "products": [
+    {"name": "Cotton Candy Cone", "category": "Cotton Candy", "desc": "Spun fresh in front of you, piled high on a paper cone.", "price": "$5", "image": "assets/img/cone.svg", "featured": true},
+    {"name": "Cotton Candy Tub", "category": "Cotton Candy", "desc": "Sealed tub that travels home. Great for party favors.", "price": "$6", "image": "assets/img/tub.svg", "featured": true},
+    {"name": "Cotton Candy Push Pop", "category": "Cotton Candy", "desc": "Layered flavors you push up and share. No sticky hands.", "price": "$5", "image": "assets/img/pushpop.svg", "featured": true},
+    {"name": "Popcorn Bucket", "category": "Popcorn", "desc": "Fresh, hot and buttery, popped right at the stand.", "price": "$5", "image": "assets/img/popcorn.svg", "featured": true},
+    {"name": "Popcorn Tub", "category": "Popcorn", "desc": "A bigger lidded tub for the car ride or the movie night.", "price": "$7", "image": "assets/img/popcorn-tub.svg", "featured": false}
+  ],
+  "flavors": ["Classic Pink Vanilla", "Blue Raspberry", "Grape", "Bubble Gum", "Cherry", "Watermelon", "Green Apple", "Unicorn Swirl"],
+  "services": [
+    {"name": "Schools & PTA nights", "icon": "🎒"},
+    {"name": "Festivals & fairs", "icon": "🎡"},
+    {"name": "Churches & community", "icon": "⛪"},
+    {"name": "Corporate & team events", "icon": "🏢"},
+    {"name": "Birthdays & private parties", "icon": "🎉"},
+    {"name": "Fundraisers & favors", "icon": "🎁"}
+  ],
+  "gallery": [],
+  "events": [
+    {"title": "Holiday Craft Market", "date": "2026-12-12", "time": "10 AM – 4 PM", "place": "Angier, NC", "booked": false},
+    {"title": "Private party", "date": "2026-12-13", "time": "", "place": "", "booked": true},
+    {"title": "Christmas Pop-Up", "date": "2026-12-19", "time": "12 – 6 PM", "place": "Raleigh, NC", "booked": false},
+    {"title": "Private party", "date": "2026-12-31", "time": "", "place": "", "booked": true},
+    {"title": "Winter Family Fun Day", "date": "2027-01-17", "time": "11 AM – 3 PM", "place": "Fuquay-Varina, NC", "booked": false},
+    {"title": "Valentine's Sweet Shop Pop-Up", "date": "2027-02-13", "time": "10 AM – 5 PM", "place": "Garner, NC", "booked": false},
+    {"title": "School event", "date": "2027-02-20", "time": "", "place": "", "booked": true}
+  ]
+}
